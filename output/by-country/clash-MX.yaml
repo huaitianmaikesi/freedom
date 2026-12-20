@@ -32,7 +32,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  server: 151.242.20.15
+  server: 151.242.20.6
   port: 11371
   udp: true
   type: vmess
